@@ -1451,3 +1451,22 @@ section {
     scroll-behavior: auto;
   }
 }
+/* Correção: textos do preload em duas linhas */
+.preloader-name {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  width: 100%;
+  white-space: normal;
+  gap: 4px;
+}
+
+.preloader-name__title,
+.preloader-name__role {
+  display: block !important;
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+}
