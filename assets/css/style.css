@@ -49,7 +49,6 @@ h3 {
   color: var(--c-500);
 }
 
-/* Link "pular para o conteúdo": fica fora da tela e só aparece com foco de teclado. */
 .skip-link {
   position: fixed;
   top: -100px;
@@ -68,7 +67,6 @@ h3 {
   top: 0;
 }
 
-/* Alvo do link "pular": recebe o foco sem desenhar um contorno em volta da página. */
 #conteudo:focus {
   outline: none;
 }
@@ -137,8 +135,7 @@ h3 {
   transform: var(--morph-name, scale(1.2));
 }
 
-/* As margens do separador precisam espelhar .hero-name span:
-   sem isso o "|" desencaixa ~2px no morph do preloader. */
+/* Separador do nome no preloader */
 .preloader-name span {
   color: var(--c-300);
   margin-inline: 0.5em;
@@ -159,9 +156,6 @@ body.loading {
   overflow: hidden;
 }
 
-/* Enquanto o preloader esta na frente, o pulsar do logo do hero fica congelado:
-   a medida do morph tem que ser a caixa definitiva e o pulso so comeca no
-   instante em que o preloader sai (handoff sem pulo de escala/opacidade). */
 body.loading .hero-logo {
   animation: none;
 }
@@ -408,8 +402,7 @@ section {
 }
 
 @keyframes heroScrollPulse {
-  0%,
-  100% {
+  0%, 100% {
     opacity: 0.55;
     transform: translateY(-2px);
   }
@@ -461,9 +454,13 @@ section {
   text-indent: 0.32em;
 }
 
-.hero-name span {
+/* Segunda linha da identificação na Hero */
+.hero-name .hero-role {
+  display: block;
+  margin: 0.35em 0 0;
+  font-size: 0.72em;
+  letter-spacing: 0.24em;
   color: var(--c-300);
-  margin-inline: 0.5em;
 }
 
 /* ---------- CTA do hero (subtítulo clicável) ---------- */
@@ -588,8 +585,7 @@ section {
 }
 
 @keyframes pillPulse {
-  0%,
-  100% {
+  0%, 100% {
     opacity: 1;
     box-shadow: 0 0 0 0 rgba(248, 249, 250, 0.35);
   }
@@ -768,7 +764,6 @@ section {
   transform: translateY(-4px);
 }
 
-/* Mantém a foto como fundo do card, ampliando a área visível da tatuagem. */
 .quote-bg {
   position: absolute;
   inset: 0;
@@ -781,7 +776,6 @@ section {
   pointer-events: none;
 }
 
-/* Print do feedback (tira larga ~5:1, altura natural) */
 .quote-print {
   position: absolute;
   right: 1rem;
